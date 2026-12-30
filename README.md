@@ -3,6 +3,7 @@
 
 # smartbooking-app
 Aplicación móvil nativa para Android
+
 Proyecto mesas finales en la **Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales – ISPC**.
 
 Creado por  **Yohana Eugenia Grosso**   | Dev / Tester / Analista de Ciberseguridad   
@@ -17,7 +18,7 @@ El **administrador** gestiona usuario y todas las reservas.
 La app no guarda las reservas por su cuenta: las pide y las envía a una API REST. Esa API guarda todo en la base de datos MySQL.
 La web (o Django Admin) usa la misma base, así que los cambios se ven en los dos lados.
 
-##Tecnologías
+## Tecnologías
 
 App: Java, Android Studio, Retrofit y Gson.
 Backend: Django REST Framework y MySQL.
